@@ -1,0 +1,9 @@
+opencv-python
+ultralytics
+python-chess
+numpy<2
+requests
+pillow
+flask
+flask-socketio
+eventlet

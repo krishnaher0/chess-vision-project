@@ -1,0 +1,16 @@
+# Python
+venv/
+models/
+__pycache__/
+*.pyc
+
+# ML / Data
+*.pt
+*.onnx
+*.zip
+runs/
+datasets/
+
+# OS
+.DS_Store
+
